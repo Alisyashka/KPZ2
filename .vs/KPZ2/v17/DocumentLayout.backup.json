@@ -1,0 +1,780 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\source\\repos\\KPZ2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D2549E57-7453-4407-A95D-43B1C78241FC}|Task_5\\Task_5.csproj|d:\\source\\repos\\kpz2\\task_5\\classdiagram1.cd||{59B0B277-7DDF-4E36-A3ED-02DAC5B9E2FA}|",
+      "RelativeMoniker": "D:0:0:{D2549E57-7453-4407-A95D-43B1C78241FC}|Task_5\\Task_5.csproj|solutionrelative:task_5\\classdiagram1.cd||{59B0B277-7DDF-4E36-A3ED-02DAC5B9E2FA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03D2B767-1868-4C3B-B0F8-A6D2D8EF23D0}|Task_4\\Task_4.csproj|d:\\source\\repos\\kpz2\\task_4\\classdiagram1.cd||{59B0B277-7DDF-4E36-A3ED-02DAC5B9E2FA}|",
+      "RelativeMoniker": "D:0:0:{03D2B767-1868-4C3B-B0F8-A6D2D8EF23D0}|Task_4\\Task_4.csproj|solutionrelative:task_4\\classdiagram1.cd||{59B0B277-7DDF-4E36-A3ED-02DAC5B9E2FA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8E21937-5299-4D2F-8878-7053939CA27E}|Task_3\\Task_3.csproj|d:\\source\\repos\\kpz2\\task_3\\classdiagram1.cd||{59B0B277-7DDF-4E36-A3ED-02DAC5B9E2FA}|",
+      "RelativeMoniker": "D:0:0:{F8E21937-5299-4D2F-8878-7053939CA27E}|Task_3\\Task_3.csproj|solutionrelative:task_3\\classdiagram1.cd||{59B0B277-7DDF-4E36-A3ED-02DAC5B9E2FA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E94E08C-6B97-4A30-8376-142E6C72DA7A}|Task_2\\Task_2.csproj|d:\\source\\repos\\kpz2\\task_2\\classdiagram1.cd||{59B0B277-7DDF-4E36-A3ED-02DAC5B9E2FA}|",
+      "RelativeMoniker": "D:0:0:{0E94E08C-6B97-4A30-8376-142E6C72DA7A}|Task_2\\Task_2.csproj|solutionrelative:task_2\\classdiagram1.cd||{59B0B277-7DDF-4E36-A3ED-02DAC5B9E2FA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{586A17DA-705F-4019-9A36-A726FD995672}|Task_1\\Task_1.csproj|d:\\source\\repos\\kpz2\\task_1\\classdiagram1.cd||{59B0B277-7DDF-4E36-A3ED-02DAC5B9E2FA}|",
+      "RelativeMoniker": "D:0:0:{586A17DA-705F-4019-9A36-A726FD995672}|Task_1\\Task_1.csproj|solutionrelative:task_1\\classdiagram1.cd||{59B0B277-7DDF-4E36-A3ED-02DAC5B9E2FA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2549E57-7453-4407-A95D-43B1C78241FC}|Task_5\\Task_5.csproj|d:\\source\\repos\\kpz2\\task_5\\characterbuilderinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2549E57-7453-4407-A95D-43B1C78241FC}|Task_5\\Task_5.csproj|solutionrelative:task_5\\characterbuilderinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{586A17DA-705F-4019-9A36-A726FD995672}|Task_1\\Task_1.csproj|d:\\source\\repos\\kpz2\\task_1\\subscriptioninterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{586A17DA-705F-4019-9A36-A726FD995672}|Task_1\\Task_1.csproj|solutionrelative:task_1\\subscriptioninterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{586A17DA-705F-4019-9A36-A726FD995672}|Task_1\\Task_1.csproj|d:\\source\\repos\\kpz2\\task_1\\subscriptionfactoryinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{586A17DA-705F-4019-9A36-A726FD995672}|Task_1\\Task_1.csproj|solutionrelative:task_1\\subscriptionfactoryinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{586A17DA-705F-4019-9A36-A726FD995672}|Task_1\\Task_1.csproj|d:\\source\\repos\\kpz2\\task_1\\domesticsubscription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{586A17DA-705F-4019-9A36-A726FD995672}|Task_1\\Task_1.csproj|solutionrelative:task_1\\domesticsubscription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E94E08C-6B97-4A30-8376-142E6C72DA7A}|Task_2\\Task_2.csproj|d:\\source\\repos\\kpz2\\task_2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E94E08C-6B97-4A30-8376-142E6C72DA7A}|Task_2\\Task_2.csproj|solutionrelative:task_2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E94E08C-6B97-4A30-8376-142E6C72DA7A}|Task_2\\Task_2.csproj|d:\\source\\repos\\kpz2\\task_2\\balaxy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E94E08C-6B97-4A30-8376-142E6C72DA7A}|Task_2\\Task_2.csproj|solutionrelative:task_2\\balaxy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{586A17DA-705F-4019-9A36-A726FD995672}|Task_1\\Task_1.csproj|d:\\source\\repos\\kpz2\\task_1\\mobileapp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{586A17DA-705F-4019-9A36-A726FD995672}|Task_1\\Task_1.csproj|solutionrelative:task_1\\mobileapp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{586A17DA-705F-4019-9A36-A726FD995672}|Task_1\\Task_1.csproj|d:\\source\\repos\\kpz2\\task_1\\subscriptionfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{586A17DA-705F-4019-9A36-A726FD995672}|Task_1\\Task_1.csproj|solutionrelative:task_1\\subscriptionfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{586A17DA-705F-4019-9A36-A726FD995672}|Task_1\\Task_1.csproj|d:\\source\\repos\\kpz2\\task_1\\premiumsubscription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{586A17DA-705F-4019-9A36-A726FD995672}|Task_1\\Task_1.csproj|solutionrelative:task_1\\premiumsubscription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{586A17DA-705F-4019-9A36-A726FD995672}|Task_1\\Task_1.csproj|d:\\source\\repos\\kpz2\\task_1\\platformfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{586A17DA-705F-4019-9A36-A726FD995672}|Task_1\\Task_1.csproj|solutionrelative:task_1\\platformfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{586A17DA-705F-4019-9A36-A726FD995672}|Task_1\\Task_1.csproj|d:\\source\\repos\\kpz2\\task_1\\iplatform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{586A17DA-705F-4019-9A36-A726FD995672}|Task_1\\Task_1.csproj|solutionrelative:task_1\\iplatform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{586A17DA-705F-4019-9A36-A726FD995672}|Task_1\\Task_1.csproj|d:\\source\\repos\\kpz2\\task_1\\website.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{586A17DA-705F-4019-9A36-A726FD995672}|Task_1\\Task_1.csproj|solutionrelative:task_1\\website.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{586A17DA-705F-4019-9A36-A726FD995672}|Task_1\\Task_1.csproj|d:\\source\\repos\\kpz2\\task_1\\managercall.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{586A17DA-705F-4019-9A36-A726FD995672}|Task_1\\Task_1.csproj|solutionrelative:task_1\\managercall.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{586A17DA-705F-4019-9A36-A726FD995672}|Task_1\\Task_1.csproj|d:\\source\\repos\\kpz2\\task_1\\mainprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{586A17DA-705F-4019-9A36-A726FD995672}|Task_1\\Task_1.csproj|solutionrelative:task_1\\mainprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{586A17DA-705F-4019-9A36-A726FD995672}|Task_1\\Task_1.csproj|d:\\source\\repos\\kpz2\\task_1\\educationalsubscription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{586A17DA-705F-4019-9A36-A726FD995672}|Task_1\\Task_1.csproj|solutionrelative:task_1\\educationalsubscription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03D2B767-1868-4C3B-B0F8-A6D2D8EF23D0}|Task_4\\Task_4.csproj|d:\\source\\repos\\kpz2\\task_4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03D2B767-1868-4C3B-B0F8-A6D2D8EF23D0}|Task_4\\Task_4.csproj|solutionrelative:task_4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8E21937-5299-4D2F-8878-7053939CA27E}|Task_3\\Task_3.csproj|d:\\source\\repos\\kpz2\\task_3\\authenticator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8E21937-5299-4D2F-8878-7053939CA27E}|Task_3\\Task_3.csproj|solutionrelative:task_3\\authenticator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E94E08C-6B97-4A30-8376-142E6C72DA7A}|Task_2\\Task_2.csproj|d:\\source\\repos\\kpz2\\task_2\\laptop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E94E08C-6B97-4A30-8376-142E6C72DA7A}|Task_2\\Task_2.csproj|solutionrelative:task_2\\laptop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2549E57-7453-4407-A95D-43B1C78241FC}|Task_5\\Task_5.csproj|d:\\source\\repos\\kpz2\\task_5\\characterdirector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2549E57-7453-4407-A95D-43B1C78241FC}|Task_5\\Task_5.csproj|solutionrelative:task_5\\characterdirector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2549E57-7453-4407-A95D-43B1C78241FC}|Task_5\\Task_5.csproj|d:\\source\\repos\\kpz2\\task_5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2549E57-7453-4407-A95D-43B1C78241FC}|Task_5\\Task_5.csproj|solutionrelative:task_5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2549E57-7453-4407-A95D-43B1C78241FC}|Task_5\\Task_5.csproj|d:\\source\\repos\\kpz2\\task_5\\enemybuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2549E57-7453-4407-A95D-43B1C78241FC}|Task_5\\Task_5.csproj|solutionrelative:task_5\\enemybuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2549E57-7453-4407-A95D-43B1C78241FC}|Task_5\\Task_5.csproj|d:\\source\\repos\\kpz2\\task_5\\herobuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2549E57-7453-4407-A95D-43B1C78241FC}|Task_5\\Task_5.csproj|solutionrelative:task_5\\herobuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2549E57-7453-4407-A95D-43B1C78241FC}|Task_5\\Task_5.csproj|d:\\source\\repos\\kpz2\\task_5\\charecter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2549E57-7453-4407-A95D-43B1C78241FC}|Task_5\\Task_5.csproj|solutionrelative:task_5\\charecter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03D2B767-1868-4C3B-B0F8-A6D2D8EF23D0}|Task_4\\Task_4.csproj|d:\\source\\repos\\kpz2\\task_4\\virus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03D2B767-1868-4C3B-B0F8-A6D2D8EF23D0}|Task_4\\Task_4.csproj|solutionrelative:task_4\\virus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03D2B767-1868-4C3B-B0F8-A6D2D8EF23D0}|Task_4\\Task_4.csproj|d:\\source\\repos\\kpz2\\task_4\\virusinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03D2B767-1868-4C3B-B0F8-A6D2D8EF23D0}|Task_4\\Task_4.csproj|solutionrelative:task_4\\virusinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8E21937-5299-4D2F-8878-7053939CA27E}|Task_3\\Task_3.csproj|d:\\source\\repos\\kpz2\\task_3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8E21937-5299-4D2F-8878-7053939CA27E}|Task_3\\Task_3.csproj|solutionrelative:task_3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E94E08C-6B97-4A30-8376-142E6C72DA7A}|Task_2\\Task_2.csproj|d:\\source\\repos\\kpz2\\task_2\\netbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E94E08C-6B97-4A30-8376-142E6C72DA7A}|Task_2\\Task_2.csproj|solutionrelative:task_2\\netbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E94E08C-6B97-4A30-8376-142E6C72DA7A}|Task_2\\Task_2.csproj|d:\\source\\repos\\kpz2\\task_2\\kiaomi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E94E08C-6B97-4A30-8376-142E6C72DA7A}|Task_2\\Task_2.csproj|solutionrelative:task_2\\kiaomi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E94E08C-6B97-4A30-8376-142E6C72DA7A}|Task_2\\Task_2.csproj|d:\\source\\repos\\kpz2\\task_2\\iprone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E94E08C-6B97-4A30-8376-142E6C72DA7A}|Task_2\\Task_2.csproj|solutionrelative:task_2\\iprone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E94E08C-6B97-4A30-8376-142E6C72DA7A}|Task_2\\Task_2.csproj|d:\\source\\repos\\kpz2\\task_2\\balaxyebook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E94E08C-6B97-4A30-8376-142E6C72DA7A}|Task_2\\Task_2.csproj|solutionrelative:task_2\\balaxyebook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E94E08C-6B97-4A30-8376-142E6C72DA7A}|Task_2\\Task_2.csproj|d:\\source\\repos\\kpz2\\task_2\\kiaomilaptop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E94E08C-6B97-4A30-8376-142E6C72DA7A}|Task_2\\Task_2.csproj|solutionrelative:task_2\\kiaomilaptop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E94E08C-6B97-4A30-8376-142E6C72DA7A}|Task_2\\Task_2.csproj|d:\\source\\repos\\kpz2\\task_2\\kiaomiebook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E94E08C-6B97-4A30-8376-142E6C72DA7A}|Task_2\\Task_2.csproj|solutionrelative:task_2\\kiaomiebook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E94E08C-6B97-4A30-8376-142E6C72DA7A}|Task_2\\Task_2.csproj|d:\\source\\repos\\kpz2\\task_2\\kiaominetbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E94E08C-6B97-4A30-8376-142E6C72DA7A}|Task_2\\Task_2.csproj|solutionrelative:task_2\\kiaominetbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E94E08C-6B97-4A30-8376-142E6C72DA7A}|Task_2\\Task_2.csproj|d:\\source\\repos\\kpz2\\task_2\\ebook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E94E08C-6B97-4A30-8376-142E6C72DA7A}|Task_2\\Task_2.csproj|solutionrelative:task_2\\ebook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E94E08C-6B97-4A30-8376-142E6C72DA7A}|Task_2\\Task_2.csproj|d:\\source\\repos\\kpz2\\task_2\\iproneebook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E94E08C-6B97-4A30-8376-142E6C72DA7A}|Task_2\\Task_2.csproj|solutionrelative:task_2\\iproneebook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E94E08C-6B97-4A30-8376-142E6C72DA7A}|Task_2\\Task_2.csproj|d:\\source\\repos\\kpz2\\task_2\\balaxynetbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E94E08C-6B97-4A30-8376-142E6C72DA7A}|Task_2\\Task_2.csproj|solutionrelative:task_2\\balaxynetbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E94E08C-6B97-4A30-8376-142E6C72DA7A}|Task_2\\Task_2.csproj|d:\\source\\repos\\kpz2\\task_2\\balaxylaptop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E94E08C-6B97-4A30-8376-142E6C72DA7A}|Task_2\\Task_2.csproj|solutionrelative:task_2\\balaxylaptop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E94E08C-6B97-4A30-8376-142E6C72DA7A}|Task_2\\Task_2.csproj|d:\\source\\repos\\kpz2\\task_2\\ipronelaptop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E94E08C-6B97-4A30-8376-142E6C72DA7A}|Task_2\\Task_2.csproj|solutionrelative:task_2\\ipronelaptop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E94E08C-6B97-4A30-8376-142E6C72DA7A}|Task_2\\Task_2.csproj|d:\\source\\repos\\kpz2\\task_2\\maindevicefactoryinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E94E08C-6B97-4A30-8376-142E6C72DA7A}|Task_2\\Task_2.csproj|solutionrelative:task_2\\maindevicefactoryinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E94E08C-6B97-4A30-8376-142E6C72DA7A}|Task_2\\Task_2.csproj|d:\\source\\repos\\kpz2\\task_2\\ipronenetbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E94E08C-6B97-4A30-8376-142E6C72DA7A}|Task_2\\Task_2.csproj|solutionrelative:task_2\\ipronenetbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ClassDiagram1.cd",
+              "DocumentMoniker": "D:\\source\\repos\\KPZ2\\Task_4\\ClassDiagram1.cd",
+              "RelativeDocumentMoniker": "Task_4\\ClassDiagram1.cd",
+              "ToolTip": "D:\\source\\repos\\KPZ2\\Task_4\\ClassDiagram1.cd",
+              "RelativeToolTip": "Task_4\\ClassDiagram1.cd",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000463|",
+              "WhenOpened": "2026-03-18T10:16:48.465Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ClassDiagram1.cd",
+              "DocumentMoniker": "D:\\source\\repos\\KPZ2\\Task_3\\ClassDiagram1.cd",
+              "RelativeDocumentMoniker": "Task_3\\ClassDiagram1.cd",
+              "ToolTip": "D:\\source\\repos\\KPZ2\\Task_3\\ClassDiagram1.cd",
+              "RelativeToolTip": "Task_3\\ClassDiagram1.cd",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000463|",
+              "WhenOpened": "2026-03-18T10:06:39.514Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ClassDiagram1.cd",
+              "DocumentMoniker": "D:\\source\\repos\\KPZ2\\Task_1\\ClassDiagram1.cd",
+              "RelativeDocumentMoniker": "Task_1\\ClassDiagram1.cd",
+              "ToolTip": "D:\\source\\repos\\KPZ2\\Task_1\\ClassDiagram1.cd",
+              "RelativeToolTip": "Task_1\\ClassDiagram1.cd",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000463|",
+              "WhenOpened": "2026-03-18T10:03:27.73Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ClassDiagram1.cd",
+              "DocumentMoniker": "D:\\source\\repos\\KPZ2\\Task_2\\ClassDiagram1.cd",
+              "RelativeDocumentMoniker": "Task_2\\ClassDiagram1.cd",
+              "ToolTip": "D:\\source\\repos\\KPZ2\\Task_2\\ClassDiagram1.cd",
+              "RelativeToolTip": "Task_2\\ClassDiagram1.cd",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000463|",
+              "WhenOpened": "2026-03-18T10:01:02.086Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SubscriptionInterface.cs",
+              "DocumentMoniker": "D:\\source\\repos\\KPZ2\\Task_1\\SubscriptionInterface.cs",
+              "RelativeDocumentMoniker": "Task_1\\SubscriptionInterface.cs",
+              "ToolTip": "D:\\source\\repos\\KPZ2\\Task_1\\SubscriptionInterface.cs",
+              "RelativeToolTip": "Task_1\\SubscriptionInterface.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T17:47:11.416Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CharacterBuilderInterface.cs",
+              "DocumentMoniker": "D:\\source\\repos\\KPZ2\\Task_5\\CharacterBuilderInterface.cs",
+              "RelativeDocumentMoniker": "Task_5\\CharacterBuilderInterface.cs",
+              "ToolTip": "D:\\source\\repos\\KPZ2\\Task_5\\CharacterBuilderInterface.cs",
+              "RelativeToolTip": "Task_5\\CharacterBuilderInterface.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T20:34:08.657Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ClassDiagram1.cd",
+              "DocumentMoniker": "D:\\source\\repos\\KPZ2\\Task_5\\ClassDiagram1.cd",
+              "RelativeDocumentMoniker": "Task_5\\ClassDiagram1.cd",
+              "ToolTip": "D:\\source\\repos\\KPZ2\\Task_5\\ClassDiagram1.cd",
+              "RelativeToolTip": "Task_5\\ClassDiagram1.cd",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000463|",
+              "WhenOpened": "2026-03-17T23:19:46.286Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SubscriptionFactoryInterface.cs",
+              "DocumentMoniker": "D:\\source\\repos\\KPZ2\\Task_1\\SubscriptionFactoryInterface.cs",
+              "RelativeDocumentMoniker": "Task_1\\SubscriptionFactoryInterface.cs",
+              "ToolTip": "D:\\source\\repos\\KPZ2\\Task_1\\SubscriptionFactoryInterface.cs",
+              "RelativeToolTip": "Task_1\\SubscriptionFactoryInterface.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T09:28:26.596Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DomesticSubscription.cs",
+              "DocumentMoniker": "D:\\source\\repos\\KPZ2\\Task_1\\DomesticSubscription.cs",
+              "RelativeDocumentMoniker": "Task_1\\DomesticSubscription.cs",
+              "ToolTip": "D:\\source\\repos\\KPZ2\\Task_1\\DomesticSubscription.cs",
+              "RelativeToolTip": "Task_1\\DomesticSubscription.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAwwAkAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T20:02:31.027Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MobileApp.cs",
+              "DocumentMoniker": "D:\\source\\repos\\KPZ2\\Task_1\\MobileApp.cs",
+              "RelativeDocumentMoniker": "Task_1\\MobileApp.cs",
+              "ToolTip": "D:\\source\\repos\\KPZ2\\Task_1\\MobileApp.cs",
+              "RelativeToolTip": "Task_1\\MobileApp.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAlwA0AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T09:17:36.417Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SubscriptionFactory.cs",
+              "DocumentMoniker": "D:\\source\\repos\\KPZ2\\Task_1\\SubscriptionFactory.cs",
+              "RelativeDocumentMoniker": "Task_1\\SubscriptionFactory.cs",
+              "ToolTip": "D:\\source\\repos\\KPZ2\\Task_1\\SubscriptionFactory.cs",
+              "RelativeToolTip": "Task_1\\SubscriptionFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T17:06:52.972Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PremiumSubscription.cs",
+              "DocumentMoniker": "D:\\source\\repos\\KPZ2\\Task_1\\PremiumSubscription.cs",
+              "RelativeDocumentMoniker": "Task_1\\PremiumSubscription.cs",
+              "ToolTip": "D:\\source\\repos\\KPZ2\\Task_1\\PremiumSubscription.cs",
+              "RelativeToolTip": "Task_1\\PremiumSubscription.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T20:03:30.96Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Balaxy.cs",
+              "DocumentMoniker": "D:\\source\\repos\\KPZ2\\Task_2\\Balaxy.cs",
+              "RelativeDocumentMoniker": "Task_2\\Balaxy.cs",
+              "ToolTip": "D:\\source\\repos\\KPZ2\\Task_2\\Balaxy.cs",
+              "RelativeToolTip": "Task_2\\Balaxy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T19:01:30.459Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\source\\repos\\KPZ2\\Task_2\\Program.cs",
+              "RelativeDocumentMoniker": "Task_2\\Program.cs",
+              "ToolTip": "D:\\source\\repos\\KPZ2\\Task_2\\Program.cs",
+              "RelativeToolTip": "Task_2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T08:18:14.436Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PlatformFactory.cs",
+              "DocumentMoniker": "D:\\source\\repos\\KPZ2\\Task_1\\PlatformFactory.cs",
+              "RelativeDocumentMoniker": "Task_1\\PlatformFactory.cs",
+              "ToolTip": "D:\\source\\repos\\KPZ2\\Task_1\\PlatformFactory.cs",
+              "RelativeToolTip": "Task_1\\PlatformFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T13:34:36.211Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IPlatform.cs",
+              "DocumentMoniker": "D:\\source\\repos\\KPZ2\\Task_1\\IPlatform.cs",
+              "RelativeDocumentMoniker": "Task_1\\IPlatform.cs",
+              "ToolTip": "D:\\source\\repos\\KPZ2\\Task_1\\IPlatform.cs",
+              "RelativeToolTip": "Task_1\\IPlatform.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T13:27:49.248Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "WebSite.cs",
+              "DocumentMoniker": "D:\\source\\repos\\KPZ2\\Task_1\\WebSite.cs",
+              "RelativeDocumentMoniker": "Task_1\\WebSite.cs",
+              "ToolTip": "D:\\source\\repos\\KPZ2\\Task_1\\WebSite.cs",
+              "RelativeToolTip": "Task_1\\WebSite.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAB9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T09:17:04.073Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ManagerCall.cs",
+              "DocumentMoniker": "D:\\source\\repos\\KPZ2\\Task_1\\ManagerCall.cs",
+              "RelativeDocumentMoniker": "Task_1\\ManagerCall.cs",
+              "ToolTip": "D:\\source\\repos\\KPZ2\\Task_1\\ManagerCall.cs",
+              "RelativeToolTip": "Task_1\\ManagerCall.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T09:18:02.866Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MainProgram.cs",
+              "DocumentMoniker": "D:\\source\\repos\\KPZ2\\Task_1\\MainProgram.cs",
+              "RelativeDocumentMoniker": "Task_1\\MainProgram.cs",
+              "ToolTip": "D:\\source\\repos\\KPZ2\\Task_1\\MainProgram.cs",
+              "RelativeToolTip": "Task_1\\MainProgram.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T16:41:30.747Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "EducationalSubscription.cs",
+              "DocumentMoniker": "D:\\source\\repos\\KPZ2\\Task_1\\EducationalSubscription.cs",
+              "RelativeDocumentMoniker": "Task_1\\EducationalSubscription.cs",
+              "ToolTip": "D:\\source\\repos\\KPZ2\\Task_1\\EducationalSubscription.cs",
+              "RelativeToolTip": "Task_1\\EducationalSubscription.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T20:03:18.739Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\source\\repos\\KPZ2\\Task_4\\Program.cs",
+              "RelativeDocumentMoniker": "Task_4\\Program.cs",
+              "ToolTip": "D:\\source\\repos\\KPZ2\\Task_4\\Program.cs",
+              "RelativeToolTip": "Task_4\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T22:09:53.388Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "LapTop.cs",
+              "DocumentMoniker": "D:\\source\\repos\\KPZ2\\Task_2\\LapTop.cs",
+              "RelativeDocumentMoniker": "Task_2\\LapTop.cs",
+              "ToolTip": "D:\\source\\repos\\KPZ2\\Task_2\\LapTop.cs",
+              "RelativeToolTip": "Task_2\\LapTop.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T19:01:33.144Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CharacterDirector.cs",
+              "DocumentMoniker": "D:\\source\\repos\\KPZ2\\Task_5\\CharacterDirector.cs",
+              "RelativeDocumentMoniker": "Task_5\\CharacterDirector.cs",
+              "ToolTip": "D:\\source\\repos\\KPZ2\\Task_5\\CharacterDirector.cs",
+              "RelativeToolTip": "Task_5\\CharacterDirector.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAYwBYAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T20:55:35.056Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Authenticator.cs",
+              "DocumentMoniker": "D:\\source\\repos\\KPZ2\\Task_3\\Authenticator.cs",
+              "RelativeDocumentMoniker": "Task_3\\Authenticator.cs",
+              "ToolTip": "D:\\source\\repos\\KPZ2\\Task_3\\Authenticator.cs",
+              "RelativeToolTip": "Task_3\\Authenticator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T21:32:22.336Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "VirusInterface.cs",
+              "DocumentMoniker": "D:\\source\\repos\\KPZ2\\Task_4\\VirusInterface.cs",
+              "RelativeDocumentMoniker": "Task_4\\VirusInterface.cs",
+              "ToolTip": "D:\\source\\repos\\KPZ2\\Task_4\\VirusInterface.cs",
+              "RelativeToolTip": "Task_4\\VirusInterface.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T08:15:30.248Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Virus.cs",
+              "DocumentMoniker": "D:\\source\\repos\\KPZ2\\Task_4\\Virus.cs",
+              "RelativeDocumentMoniker": "Task_4\\Virus.cs",
+              "ToolTip": "D:\\source\\repos\\KPZ2\\Task_4\\Virus.cs",
+              "RelativeToolTip": "Task_4\\Virus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T08:35:01.925Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\source\\repos\\KPZ2\\Task_5\\Program.cs",
+              "RelativeDocumentMoniker": "Task_5\\Program.cs",
+              "ToolTip": "D:\\source\\repos\\KPZ2\\Task_5\\Program.cs",
+              "RelativeToolTip": "Task_5\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T10:15:05.6Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "HeroBuilder.cs",
+              "DocumentMoniker": "D:\\source\\repos\\KPZ2\\Task_5\\HeroBuilder.cs",
+              "RelativeDocumentMoniker": "Task_5\\HeroBuilder.cs",
+              "ToolTip": "D:\\source\\repos\\KPZ2\\Task_5\\HeroBuilder.cs",
+              "RelativeToolTip": "Task_5\\HeroBuilder.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAAACcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T20:35:37.856Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Charecter.cs",
+              "DocumentMoniker": "D:\\source\\repos\\KPZ2\\Task_5\\Charecter.cs",
+              "RelativeDocumentMoniker": "Task_5\\Charecter.cs",
+              "ToolTip": "D:\\source\\repos\\KPZ2\\Task_5\\Charecter.cs",
+              "RelativeToolTip": "Task_5\\Charecter.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAYwBMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T20:48:31.079Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "EnemyBuilder.cs",
+              "DocumentMoniker": "D:\\source\\repos\\KPZ2\\Task_5\\EnemyBuilder.cs",
+              "RelativeDocumentMoniker": "Task_5\\EnemyBuilder.cs",
+              "ToolTip": "D:\\source\\repos\\KPZ2\\Task_5\\EnemyBuilder.cs",
+              "RelativeToolTip": "Task_5\\EnemyBuilder.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAkwCkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T21:02:29.744Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\source\\repos\\KPZ2\\Task_3\\Program.cs",
+              "RelativeDocumentMoniker": "Task_3\\Program.cs",
+              "ToolTip": "D:\\source\\repos\\KPZ2\\Task_3\\Program.cs",
+              "RelativeToolTip": "Task_3\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T21:25:15.429Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Kiaomi.cs",
+              "DocumentMoniker": "D:\\source\\repos\\KPZ2\\Task_2\\Kiaomi.cs",
+              "RelativeDocumentMoniker": "Task_2\\Kiaomi.cs",
+              "ToolTip": "D:\\source\\repos\\KPZ2\\Task_2\\Kiaomi.cs",
+              "RelativeToolTip": "Task_2\\Kiaomi.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T19:01:33.052Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "KiaomiNetbook.cs",
+              "DocumentMoniker": "D:\\source\\repos\\KPZ2\\Task_2\\KiaomiNetbook.cs",
+              "RelativeDocumentMoniker": "Task_2\\KiaomiNetbook.cs",
+              "ToolTip": "D:\\source\\repos\\KPZ2\\Task_2\\KiaomiNetbook.cs",
+              "RelativeToolTip": "Task_2\\KiaomiNetbook.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T19:01:33.202Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "KiaomiEbook.cs",
+              "DocumentMoniker": "D:\\source\\repos\\KPZ2\\Task_2\\KiaomiEbook.cs",
+              "RelativeDocumentMoniker": "Task_2\\KiaomiEbook.cs",
+              "ToolTip": "D:\\source\\repos\\KPZ2\\Task_2\\KiaomiEbook.cs",
+              "RelativeToolTip": "Task_2\\KiaomiEbook.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T19:01:33.606Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "KiaomiLapTop.cs",
+              "DocumentMoniker": "D:\\source\\repos\\KPZ2\\Task_2\\KiaomiLapTop.cs",
+              "RelativeDocumentMoniker": "Task_2\\KiaomiLapTop.cs",
+              "ToolTip": "D:\\source\\repos\\KPZ2\\Task_2\\KiaomiLapTop.cs",
+              "RelativeToolTip": "Task_2\\KiaomiLapTop.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T19:01:33.767Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "BalaxyEbook.cs",
+              "DocumentMoniker": "D:\\source\\repos\\KPZ2\\Task_2\\BalaxyEbook.cs",
+              "RelativeDocumentMoniker": "Task_2\\BalaxyEbook.cs",
+              "ToolTip": "D:\\source\\repos\\KPZ2\\Task_2\\BalaxyEbook.cs",
+              "RelativeToolTip": "Task_2\\BalaxyEbook.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T19:01:33.729Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Netbook.cs",
+              "DocumentMoniker": "D:\\source\\repos\\KPZ2\\Task_2\\Netbook.cs",
+              "RelativeDocumentMoniker": "Task_2\\Netbook.cs",
+              "ToolTip": "D:\\source\\repos\\KPZ2\\Task_2\\Netbook.cs",
+              "RelativeToolTip": "Task_2\\Netbook.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T19:01:33.931Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "IProneEbook.cs",
+              "DocumentMoniker": "D:\\source\\repos\\KPZ2\\Task_2\\IProneEbook.cs",
+              "RelativeDocumentMoniker": "Task_2\\IProneEbook.cs",
+              "ToolTip": "D:\\source\\repos\\KPZ2\\Task_2\\IProneEbook.cs",
+              "RelativeToolTip": "Task_2\\IProneEbook.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T19:01:33.674Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Ebook.cs",
+              "DocumentMoniker": "D:\\source\\repos\\KPZ2\\Task_2\\Ebook.cs",
+              "RelativeDocumentMoniker": "Task_2\\Ebook.cs",
+              "ToolTip": "D:\\source\\repos\\KPZ2\\Task_2\\Ebook.cs",
+              "RelativeToolTip": "Task_2\\Ebook.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T19:01:33.805Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "IProne.cs",
+              "DocumentMoniker": "D:\\source\\repos\\KPZ2\\Task_2\\IProne.cs",
+              "RelativeDocumentMoniker": "Task_2\\IProne.cs",
+              "ToolTip": "D:\\source\\repos\\KPZ2\\Task_2\\IProne.cs",
+              "RelativeToolTip": "Task_2\\IProne.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwBAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T11:16:11.386Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "BalaxyNetbook.cs",
+              "DocumentMoniker": "D:\\source\\repos\\KPZ2\\Task_2\\BalaxyNetbook.cs",
+              "RelativeDocumentMoniker": "Task_2\\BalaxyNetbook.cs",
+              "ToolTip": "D:\\source\\repos\\KPZ2\\Task_2\\BalaxyNetbook.cs",
+              "RelativeToolTip": "Task_2\\BalaxyNetbook.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T19:01:33.529Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "BalaxyLapTop.cs",
+              "DocumentMoniker": "D:\\source\\repos\\KPZ2\\Task_2\\BalaxyLapTop.cs",
+              "RelativeDocumentMoniker": "Task_2\\BalaxyLapTop.cs",
+              "ToolTip": "D:\\source\\repos\\KPZ2\\Task_2\\BalaxyLapTop.cs",
+              "RelativeToolTip": "Task_2\\BalaxyLapTop.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T19:01:33.34Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "IProneLapTop.cs",
+              "DocumentMoniker": "D:\\source\\repos\\KPZ2\\Task_2\\IProneLapTop.cs",
+              "RelativeDocumentMoniker": "Task_2\\IProneLapTop.cs",
+              "ToolTip": "D:\\source\\repos\\KPZ2\\Task_2\\IProneLapTop.cs",
+              "RelativeToolTip": "Task_2\\IProneLapTop.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T19:01:33.261Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "MainDeviceFactoryInterface.cs",
+              "DocumentMoniker": "D:\\source\\repos\\KPZ2\\Task_2\\MainDeviceFactoryInterface.cs",
+              "RelativeDocumentMoniker": "Task_2\\MainDeviceFactoryInterface.cs",
+              "ToolTip": "D:\\source\\repos\\KPZ2\\Task_2\\MainDeviceFactoryInterface.cs",
+              "RelativeToolTip": "Task_2\\MainDeviceFactoryInterface.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T08:46:11.649Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "IProneNetbook.cs",
+              "DocumentMoniker": "D:\\source\\repos\\KPZ2\\Task_2\\IProneNetbook.cs",
+              "RelativeDocumentMoniker": "Task_2\\IProneNetbook.cs",
+              "ToolTip": "D:\\source\\repos\\KPZ2\\Task_2\\IProneNetbook.cs",
+              "RelativeToolTip": "Task_2\\IProneNetbook.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T19:01:33.432Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

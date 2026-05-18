@@ -1,0 +1,14 @@
+D:\source\repos\KPZ2\Task_4\bin\Debug\net9.0\Task_4.exe
+D:\source\repos\KPZ2\Task_4\bin\Debug\net9.0\Task_4.deps.json
+D:\source\repos\KPZ2\Task_4\bin\Debug\net9.0\Task_4.runtimeconfig.json
+D:\source\repos\KPZ2\Task_4\bin\Debug\net9.0\Task_4.dll
+D:\source\repos\KPZ2\Task_4\bin\Debug\net9.0\Task_4.pdb
+D:\source\repos\KPZ2\Task_4\obj\Debug\net9.0\Task_4.GeneratedMSBuildEditorConfig.editorconfig
+D:\source\repos\KPZ2\Task_4\obj\Debug\net9.0\Task_4.AssemblyInfoInputs.cache
+D:\source\repos\KPZ2\Task_4\obj\Debug\net9.0\Task_4.AssemblyInfo.cs
+D:\source\repos\KPZ2\Task_4\obj\Debug\net9.0\Task_4.csproj.CoreCompileInputs.cache
+D:\source\repos\KPZ2\Task_4\obj\Debug\net9.0\Task_4.dll
+D:\source\repos\KPZ2\Task_4\obj\Debug\net9.0\refint\Task_4.dll
+D:\source\repos\KPZ2\Task_4\obj\Debug\net9.0\Task_4.pdb
+D:\source\repos\KPZ2\Task_4\obj\Debug\net9.0\Task_4.genruntimeconfig.cache
+D:\source\repos\KPZ2\Task_4\obj\Debug\net9.0\ref\Task_4.dll
